@@ -1,0 +1,43 @@
+# Atelier Android - Interfaces Utilisateur
+
+## 👤 Étudiant
+- **Nom:** ahlam
+- **Date:** 2025-11-07
+
+## 📱 Exercices réalisés
+### Exercice 1 : Calculatrice (LinearLayout)
+- ✅ Interface avec LinearLayout
+- ✅ Opérations d'addition et soustraction
+- ✅ Validation des entrées
+
+### Exercice 2 : Profil Utilisateur (ConstraintLayout)
+- ✅ Interface avec ConstraintLayout
+- ✅ Formulaire de profil
+- ✅ Mise à jour des informations
+
+### Challenge : Application de Contact
+- ✅ Formulaire complet
+- ✅ RadioButtons pour catégories
+- ✅ Validation complète
+- ✅ Affichage formaté
+- ✅ Fonction de réinitialisation
+
+## 🖼️ Captures d'écran
+### Calculatrice
+![calculator](screenshots/calculatrice.png)
+
+### Profil Utilisateur
+![profil](screenshots/profil.png)
+
+### Challenge Contact
+![challenge-contact](screenshots/contact.png)
+
+## 📚 Ce que j'ai appris
+- Comment utiliser LinearLayout et ConstraintLayout
+- Comment gérer les événements avec Kotlin
+- Comment valider les entrées utilisateur
+- Comment créer des interfaces claires
+
+## 💡 Difficultés rencontrées
+- Organisation des fichiers
+- Liens entre XML et Kotlin
