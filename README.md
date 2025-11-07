@@ -1,8 +1,8 @@
 # Atelier Android - Interfaces Utilisateur
 
 ## 👤 Étudiant
-- **Nom:** ahlam
-- **Date:** 2025-11-07
+- **Nom:** Ahlam
+- **Date:** 07/11/2025
 
 ## 📱 Exercices réalisés
 ### Exercice 1 : Calculatrice (LinearLayout)
@@ -24,13 +24,13 @@
 
 ## 🖼️ Captures d'écran
 ### Calculatrice
-![calculator](screenshots/calculatrice.png)
+![calculator](screenshot/calculatrice.png)
 
 ### Profil Utilisateur
-![profil](screenshots/profil.png)
+![profil](screenshot/profil.png)
 
 ### Challenge Contact
-![challenge-contact](screenshots/contact.png)
+![challenge-contact](screenshot/contact.png)
 
 ## 📚 Ce que j'ai appris
 - Comment utiliser LinearLayout et ConstraintLayout
@@ -39,5 +39,6 @@
 - Comment créer des interfaces claires
 
 ## 💡 Difficultés rencontrées
+- Première utilisation de GitHub
 - Organisation des fichiers
 - Liens entre XML et Kotlin
